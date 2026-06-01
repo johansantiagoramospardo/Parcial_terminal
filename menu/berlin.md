@@ -9,3 +9,6 @@ te recomiendo:
 
 
 https://estoesfrancia.com/wp-content/uploads/2024/04/subir-torre-eiffel.jpg
+
+esta es una ciudad muy completa por su avance y tecnologia y su desarrollo como
+una ciudad innovadora y con un orden que te va encantar
