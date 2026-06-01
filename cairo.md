@@ -8,3 +8,6 @@ Te recomiendo:
 . montarse en un camello
 
 
+https://www.touristegypt.com/wp-content/uploads/2023/03/giza-pyramids-cairo-egypt-with-palm-1024x634.jpg
+
+
